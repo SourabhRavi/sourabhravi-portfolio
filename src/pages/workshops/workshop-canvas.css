@@ -237,3 +237,20 @@
 .wc-agenda-progress{left:calc(75px + 16px + 11px)}
 @media(max-width:1050px){.wc-agenda-progress{left:calc(75px + 16px + 11px)}}
 @media(max-width:720px){.wc-agenda-progress{left:calc(57px + 10px + 10px)}}
+
+/* Native smooth anchor navigation, scoped to the workshop page only. */
+html:has(.workshop-canvas) {
+  scroll-behavior: smooth;
+  scroll-padding-block-start: 1.5rem;
+}
+
+.workshop-canvas [id] {
+  scroll-margin-block-start: 1.5rem;
+}
+
+/* Respect visitors who ask the browser to reduce motion. */
+@media (prefers-reduced-motion: reduce) {
+  html:has(.workshop-canvas) {
+    scroll-behavior: auto;
+  }
+}
