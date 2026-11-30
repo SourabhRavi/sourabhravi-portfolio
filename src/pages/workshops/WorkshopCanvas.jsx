@@ -169,7 +169,7 @@ export default function WorkshopCanvas() {
     <main className="workshop-canvas" ref={root}>
       <div className="wc-progress" aria-hidden="true"><div /></div>
       <header className="wc-nav">
-        <a className="wc-wordmark" href="/workshops/react-launchpad" aria-label="Workshop home"><span>W</span><b>WORKSHOP<br/>SERIES / 01</b></a>
+        <a className="wc-wordmark" href="/workshops/react-launchpad" aria-label="Workshop home"><span>W</span><b>WORKSHOP<br/>SERIES / 09</b></a>
         <div className="wc-nav-note"><i/> OPEN FOR COLLEGE COLLABORATIONS</div>
         <a className="wc-nav-cta" href="#register">SAVE YOUR SEAT <ArrowUpRight size={15}/></a>
       </header>
@@ -220,7 +220,7 @@ export default function WorkshopCanvas() {
         <div className="wc-build-head wc-reveal-group">
           <SectionStamp number="02" label="THE BUILD"/>
           <div className="wc-build-title"><span className="wc-overline">MEET YOUR WORKSHOP PROJECT</span><h2 className="wc-line-reveal">This is <em>BuildBoard.</em></h2><p>A project board inspired by the tools real teams use. Familiar enough to understand. Rich enough to teach you React.</p></div>
-          <div className="wc-build-note"><span>PRODUCT BRIEF / 001</span><b>Not a screenshot.<br/>A set of decisions.</b><p>Every button has a job. Every interaction teaches a concept.</p></div>
+          <div className="wc-build-note"><span>PRODUCT BRIEF / 009</span><b>Not a screenshot.<br/>A set of decisions.</b><p>Every button has a job. Every interaction teaches a concept.</p></div>
         </div>
         <div className="wc-demo-wrap wc-reveal"><div className="wc-demo-top"><span><i/> TRY THE MINI BOARD</span><span>INTERACTIVE · NO SIGN-IN</span></div><BoardPlayground/><div className="wc-demo-caption"><span>PLAY WITH IT.</span><p>Add a task. Move it through the workflow. That's state, events and rendering working together.</p><b>YOU'LL BUILD THE FULL VERSION IN THE SESSION ↗</b><a className="wc-demo-faq-link" href="#faq">Got questions before you join? Browse the FAQs ↗</a></div></div>
         <div className="wc-build-bottom"><span>THE STACK</span><div><b>REACT</b><b>VITE</b><b>JAVASCRIPT</b><b>CSS</b><b>LOCALSTORAGE</b></div><span>NO BACKEND. NO MAGIC.</span></div>
@@ -272,7 +272,7 @@ export default function WorkshopCanvas() {
 
       <section className="wc-next wc-reveal-group"><div className="wc-next-top"><SectionStamp number="08" label="AFTER THIS"/></div><h2 className="wc-line-reveal">One project down.<br/><em>A whole stack ahead.</em></h2><p className="wc-reveal">This is chapter one. Later sessions can take the same product further: APIs, routing, databases, real-time features, AI integrations and the practices that help software ship responsibly.</p><div className="wc-next-path">{[["02","Connect it","Routing + APIs"],["03","Store it","Node + database"],["04","Make it live","Realtime systems"],["05","Add intelligence","AI + responsible integration"],["06","Ship it","Testing + accessibility"]].map(([n,a,b])=><div key={n}><span>{n}</span><b>{a}</b><small>{b}</small></div>)}</div></section>
 
-      <section className="wc-register" id="register"><div className="wc-register-pattern" aria-hidden="true"/><div className="wc-register-inner"><span className="wc-register-kicker"><i/> THE FIRST BUILD IS YOURS</span><h2>Less scrolling.<br/><em>More shipping.</em></h2><p>Bring your curiosity. Leave with a project you can explain, extend and make your own.</p><a className="wc-button wc-button-dark" href="mailto:sourabh.k.ravi@gmail.com?subject=React%20Workshop%20%7C%20College%20Collaboration">ENQUIRE ABOUT A WORKSHOP <ArrowUpRight size={18}/></a><span className="wc-register-foot">FOR STUDENT GROUPS · TECH CLUBS · AI COMMUNITIES</span></div><div className="wc-register-side"><span>WORKSHOP / 001</span><b>LEARN<br/>THROUGH<br/>BUILDING.</b><span>REACT FOUNDATIONS</span></div></section>
+      <section className="wc-register" id="register"><div className="wc-register-pattern" aria-hidden="true"/><div className="wc-register-inner"><span className="wc-register-kicker"><i/> THE FIRST BUILD IS YOURS</span><h2>Less scrolling.<br/><em>More shipping.</em></h2><p>Bring your curiosity. Leave with a project you can explain, extend and make your own.</p><a className="wc-button wc-button-dark" href="mailto:sourabh.k.ravi@gmail.com?subject=React%20Workshop%20%7C%20College%20Collaboration">ENQUIRE ABOUT A WORKSHOP <ArrowUpRight size={18}/></a><span className="wc-register-foot">FOR STUDENT GROUPS · TECH CLUBS · AI COMMUNITIES</span></div><div className="wc-register-side"><span>WORKSHOP / 009</span><b>LEARN<br/>THROUGH<br/>BUILDING.</b><span>REACT FOUNDATIONS</span></div></section>
       <footer className="wc-footer"><a href="#top" className="wc-footer-mark">W<span>.</span></a><span>MAKE THE WEB MAKE SENSE.</span><a href="/">BACK TO PORTFOLIO ↗</a><span>© {new Date().getFullYear()} WORKSHOP SERIES</span></footer>
     </main>
   );
